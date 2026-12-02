@@ -1,0 +1,64 @@
+﻿id_alumno,alumno,cargo,id_docente,jurado
+1,Himer Edwin Albino Ortega,Presidente,2,Dra. Flor Maria Ayala Albites
+1,Himer Edwin Albino Ortega,Secretario,3,Mg. Cecilia Vilma Martínez Morales
+1,Himer Edwin Albino Ortega,Vocal,4,Mg. Kathleen Santos Basilio
+2,Jhosep Nino Tenorio Arones,Presidente,1,Dr. Miguel Alfredo Carrasco Muñoz
+2,Jhosep Nino Tenorio Arones,Secretario,6,Mg. Leo Cisneros Martínez
+2,Jhosep Nino Tenorio Arones,Vocal,7,Mg. Mercedes Vilma Barrueta Santillán
+3,Jose Manuel Matos Espinoza,Presidente,9,Dra. Lilia Lucy Campos Cornejo
+3,Jose Manuel Matos Espinoza,Secretario,10,Mg. Felix Dulio Sobrado Chavez
+3,Jose Manuel Matos Espinoza,Vocal,4,Mg. Kathleen Santos Basilio
+4,Francisco Charly Rivera Vargas,Presidente,11,Dr. Edilberto Enrique Suero Rojas
+4,Francisco Charly Rivera Vargas,Secretario,10,Mg. Felix Dulio Sobrado Chavez
+4,Francisco Charly Rivera Vargas,Vocal,12,Mg. Ana María Victorio Valderrama
+5,Andres Alfonso Miraval Claudio,Presidente,1,Dr. Miguel Alfredo Carrasco Muñoz
+5,Andres Alfonso Miraval Claudio,Secretario,13,Mg. Elizabeth Chavez Huaman
+5,Andres Alfonso Miraval Claudio,Vocal,4,Mg. Kathleen Santos Basilio
+6,Christopher Luis Quijano Ramos,Presidente,14,Dra. Edith Haydee Beraun Quiñones
+6,Christopher Luis Quijano Ramos,Secretario,15,Mg. Crisanto Mallqui Cruz
+6,Christopher Luis Quijano Ramos,Vocal,16,Mg. Katherine Joely Jaimes Rojas
+7,María Verónica Vargas Valverde,Presidente,9,Dra. Lilia Lucy Campos Cornejo
+7,María Verónica Vargas Valverde,Secretario,3,Mg. Cecilia Vilma Martínez Morales
+7,María Verónica Vargas Valverde,Vocal,6,Mg. Leo Cisneros Martínez
+8,Floriza Marisol Caqui Acosta,Presidente,14,Dra. Edith Haydee Beraun Quiñones
+8,Floriza Marisol Caqui Acosta,Secretario,12,Mg. Ana María Victorio Valderrama
+8,Floriza Marisol Caqui Acosta,Vocal,13,Mg. Elizabeth Chavez Huaman
+9,Carlos Miguel Mendoza Mallma,Presidente,2,Dra. Flor Maria Ayala Albites
+9,Carlos Miguel Mendoza Mallma,Secretario,13,Mg. Elizabeth Chavez Huaman
+9,Carlos Miguel Mendoza Mallma,Vocal,16,Mg. Katherine Joely Jaimes Rojas
+10,Kareen Fiorella Herrera Narvaez,Presidente,17,Dr. Reynaldo Marcial Ostos Miraval
+10,Kareen Fiorella Herrera Narvaez,Secretario,6,Mg. Leo Cisneros Martínez
+10,Kareen Fiorella Herrera Narvaez,Vocal,4,Mg. Kathleen Santos Basilio
+11,Yon Luis Ayala Perez,Presidente,9,Dra. Lilia Lucy Campos Cornejo
+11,Yon Luis Ayala Perez,Secretario,6,Mg. Leo Cisneros Martínez
+11,Yon Luis Ayala Perez,Vocal,16,Mg. Katherine Joely Jaimes Rojas
+12,Wendy Oshin Estacio Rivera,Presidente,2,Dra. Flor Maria Ayala Albites
+12,Wendy Oshin Estacio Rivera,Secretario,13,Mg. Elizabeth Chavez Huaman
+12,Wendy Oshin Estacio Rivera,Vocal,18,Mg. Serminian Francisca Vega Leon
+13,Ronald Jhon Almerco Martinez,Presidente,20,Dra. Rosario Elva Sanchez Infantas
+13,Ronald Jhon Almerco Martinez,Secretario,8,Dra. Jeanette Susana Mendoza Loli
+13,Ronald Jhon Almerco Martinez,Vocal,16,Mg. Katherine Joely Jaimes Rojas
+14,Jaidira Kaykana Pérez Pinedo,Presidente,1,Dr. Miguel Alfredo Carrasco Muñoz
+14,Jaidira Kaykana Pérez Pinedo,Secretario,14,Dra. Edith Haydee Beraun Quiñones
+14,Jaidira Kaykana Pérez Pinedo,Vocal,12,Mg. Ana María Victorio Valderrama
+15,Nisi Talita Arroyo Vizcaya,Presidente,2,Dra. Flor Maria Ayala Albites
+15,Nisi Talita Arroyo Vizcaya,Secretario,3,Mg. Cecilia Vilma Martínez Morales
+15,Nisi Talita Arroyo Vizcaya,Vocal,13,Mg. Elizabeth Chavez Huaman
+16,Stephany Greys Cardenas Alazar,Presidente,9,Dra. Lilia Lucy Campos Cornejo
+16,Stephany Greys Cardenas Alazar,Secretario,15,Mg. Crisanto Mallqui Cruz
+16,Stephany Greys Cardenas Alazar,Vocal,13,Mg. Elizabeth Chavez Huaman
+17,Milagros Guadalupe Silva Zelada,Presidente,17,Dr. Reynaldo Marcial Ostos Miraval
+17,Milagros Guadalupe Silva Zelada,Secretario,14,Dra. Edith Haydee Beraun Quiñones
+17,Milagros Guadalupe Silva Zelada,Vocal,7,Mg. Mercedes Vilma Barrueta Santillán
+18,Jharitza Alejandrina Tafur Villanueva,Presidente,9,Dra. Lilia Lucy Campos Cornejo
+18,Jharitza Alejandrina Tafur Villanueva,Secretario,5,Mg. Jesus Aurelio Calle Ilizarbe
+18,Jharitza Alejandrina Tafur Villanueva,Vocal,21,Mg. Marvin Aguirre Gonzales
+19,Yuly Hinostroza Pablo,Presidente,11,Dr. Edilberto Enrique Suero Rojas
+19,Yuly Hinostroza Pablo,Secretario,8,Dra. Jeanette Susana Mendoza Loli
+19,Yuly Hinostroza Pablo,Vocal,7,Mg. Mercedes Vilma Barrueta Santillán
+20,Lois Macedo Mori,Presidente,9,Dra. Lilia Lucy Campos Cornejo
+20,Lois Macedo Mori,Secretario,20,Dra. Rosario Elva Sanchez Infantas
+20,Lois Macedo Mori,Vocal,19,Dr. Gabriel Leonardo Coletti Escobar
+21,Yeny Primitiva Rojas Pardo,Presidente,2,Dra. Flor Maria Ayala Albites
+21,Yeny Primitiva Rojas Pardo,Secretario,14,Dra. Edith Haydee Beraun Quiñones
+21,Yeny Primitiva Rojas Pardo,Vocal,17,Dr. Reynaldo Marcial Ostos Miraval
